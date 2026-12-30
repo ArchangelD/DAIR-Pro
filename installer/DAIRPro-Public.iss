@@ -5,6 +5,7 @@
 AppId={{E87BE2CD-1D24-433F-988D-558E4C4BFEA1}
 AppName=D’AIR Pro
 AppVersion=1.0.0
+LicenseFile=Windows-SDK-terms.txt
 AppPublisher=Danil Lobachev
 DefaultDirName={localappdata}\Programs\DAIR Pro
 DefaultGroupName=D’AIR Pro
@@ -33,7 +34,7 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked; Check: not IsQATest
 Name: "fileintegration"; Description: "Register D’AIR Pro as an optional Open with application"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked; Check: not IsQATest
 [Files]
-Source: "{#SourceDir}\*"; DestDir: "{app}"; Excludes: "Data\*,Data.*\*,.installed*,unins*.exe,unins*.dat"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#SourceDir}\*"; DestDir: "{app}"; Excludes: "Data\*,Data.*\*,.installed*,unins*.exe,unins*.dat,*.pdb"; Flags: ignoreversion recursesubdirs createallsubdirs
 [Icons]
 Name: "{userprograms}\D’AIR Pro"; Filename: "{app}\DAIRPro.exe"; WorkingDir: "{app}"; Check: not IsQATest
 Name: "{userdesktop}\D’AIR Pro"; Filename: "{app}\DAIRPro.exe"; WorkingDir: "{app}"; Tasks: desktopicon; Check: not IsQATest

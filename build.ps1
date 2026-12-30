@@ -23,6 +23,9 @@ foreach ($dir in @("host\fxr\$ver","shared\Microsoft.NETCore.App\$ver","shared\M
     Copy-Item -Path "$dotnet\$dir\*" -Destination $target.FullName -Recurse -Force
 }
 foreach ($name in @('dotnet.exe','LICENSE.txt','ThirdPartyNotices.txt')) { Copy-Item -LiteralPath "$dotnet\$name" -Destination $runtime -Force }
+Copy-Item -LiteralPath "$root\LICENSE" -Destination "$output\LICENSE.txt" -Force
+Copy-Item -LiteralPath "$root\THIRD_PARTY_NOTICES.md" -Destination "$output\THIRD_PARTY_NOTICES.md" -Force
+Copy-Item -LiteralPath "$root\installer\Windows-SDK-terms.txt" -Destination "$output\Licenses\Windows-SDK-terms.txt" -Force
 if ($InnoSetup) {
     & $InnoSetup "/DSourceDir=$output" "$root\installer\DAIRPro-Public.iss"
     if ($LASTEXITCODE) { throw 'Installer build failed' }
