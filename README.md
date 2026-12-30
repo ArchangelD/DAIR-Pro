@@ -5,6 +5,8 @@
 
 A local desktop music player for Windows, built for personal music libraries and high-quality playback.
 
+<p align="center"><a href="docs/preview/DAIR-Pro-Library.png"><img src="docs/preview/DAIR-Pro-Library.png" alt="DAIR Pro music library with album artwork and playback controls" width="100%"></a></p>
+
 ## Trailer
 
 https://github.com/user-attachments/assets/de9e14b0-921c-4dc1-bd72-fdee9d3b70d0
