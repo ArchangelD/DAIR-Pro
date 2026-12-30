@@ -21,6 +21,8 @@ Click any preview to open the full-resolution image.
 
 [Open the full gallery: 12 interface slides + 13 brochure pages](docs/preview/README.md)
 
+[Russian edition (13 pages)](docs/preview/README.md#product-brochure-russian)
+
 ### Interface gallery (English)
 
 <p align="center"><a href="docs/preview/interface/01-Albums.png"><img src="docs/preview/thumbs/interface/01-Albums.webp" alt="Albums" width="100%"></a></p>
