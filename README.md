@@ -20,36 +20,25 @@ A local desktop music player for Windows, built for personal music libraries and
 | | |
 |:---:|:---:|
 | [![Albums](docs/preview/interface/01-Albums.png)](docs/preview/interface/01-Albums.png) | [![Track list](docs/preview/interface/02-Track-list.png)](docs/preview/interface/02-Track-list.png) |
-
-<details><summary>View all 12 interface slides</summary>
-
-| | |
-|:---:|:---:|
 | [![Equalizer](docs/preview/interface/03-Equalizer.png)](docs/preview/interface/03-Equalizer.png) | [![Audio output](docs/preview/interface/04-Audio-output.png)](docs/preview/interface/04-Audio-output.png) |
 | [![ReplayGain](docs/preview/interface/05-ReplayGain.png)](docs/preview/interface/05-ReplayGain.png) | [![Transitions](docs/preview/interface/06-Transitions.png)](docs/preview/interface/06-Transitions.png) |
 | [![Lyrics](docs/preview/interface/07-Lyrics.png)](docs/preview/interface/07-Lyrics.png) | [![Sleep timer](docs/preview/interface/08-Sleep-timer.png)](docs/preview/interface/08-Sleep-timer.png) |
 | [![Appearance](docs/preview/interface/09-Appearance.png)](docs/preview/interface/09-Appearance.png) | [![Artwork](docs/preview/interface/10-Artwork.png)](docs/preview/interface/10-Artwork.png) |
 | [![Library layout](docs/preview/interface/11-Library-layout.png)](docs/preview/interface/11-Library-layout.png) | [![Animations](docs/preview/interface/12-Animations.png)](docs/preview/interface/12-Animations.png) |
 
-</details>
 
-### Product brochure (Russian)
-
-| | |
-|:---:|:---:|
-| [![HiFi Playback](docs/preview/brochure-ru/02-HiFi-Playback.png)](docs/preview/brochure-ru/02-HiFi-Playback.png) | [![Equalizer](docs/preview/brochure-ru/03-Equalizer.png)](docs/preview/brochure-ru/03-Equalizer.png) |
-
-<details><summary>View the remaining brochure pages</summary>
+### Product brochure (English) — 13 pages, including the cover
 
 | | |
 |:---:|:---:|
-| [![TinyASR Voice Control](docs/preview/brochure-ru/04-TinyASR-Voice-Control.png)](docs/preview/brochure-ru/04-TinyASR-Voice-Control.png) | [![Music Library](docs/preview/brochure-ru/05-Music-Library.png)](docs/preview/brochure-ru/05-Music-Library.png) |
-| [![Queue Playlists](docs/preview/brochure-ru/06-Queue-Playlists.png)](docs/preview/brochure-ru/06-Queue-Playlists.png) | [![Intelligent Discovery](docs/preview/brochure-ru/07-Intelligent-Discovery.png)](docs/preview/brochure-ru/07-Intelligent-Discovery.png) |
-| [![Artwork Metadata](docs/preview/brochure-ru/08-Artwork-Metadata.png)](docs/preview/brochure-ru/08-Artwork-Metadata.png) | [![Synchronized Lyrics](docs/preview/brochure-ru/09-Synchronized-Lyrics.png)](docs/preview/brochure-ru/09-Synchronized-Lyrics.png) |
-| [![Appearance Themes](docs/preview/brochure-ru/10-Appearance-Themes.png)](docs/preview/brochure-ru/10-Appearance-Themes.png) | [![Library Maintenance](docs/preview/brochure-ru/11-Library-Maintenance.png)](docs/preview/brochure-ru/11-Library-Maintenance.png) |
-| [![Windows Android Connectivity](docs/preview/brochure-ru/12-Windows-Android-Connectivity.png)](docs/preview/brochure-ru/12-Windows-Android-Connectivity.png) | [![System Integration](docs/preview/brochure-ru/13-System-Integration.png)](docs/preview/brochure-ru/13-System-Integration.png) |
+| [![HiFi Playback](docs/preview/brochure-en/02-HiFi-Playback.png)](docs/preview/brochure-en/02-HiFi-Playback.png) | [![Equalizer](docs/preview/brochure-en/03-Equalizer.png)](docs/preview/brochure-en/03-Equalizer.png) |
+| [![TinyASR Voice Control](docs/preview/brochure-en/04-TinyASR-Voice-Control.png)](docs/preview/brochure-en/04-TinyASR-Voice-Control.png) | [![Music Library](docs/preview/brochure-en/05-Music-Library.png)](docs/preview/brochure-en/05-Music-Library.png) |
+| [![Queue Playlists](docs/preview/brochure-en/06-Queue-Playlists.png)](docs/preview/brochure-en/06-Queue-Playlists.png) | [![Intelligent Discovery](docs/preview/brochure-en/07-Intelligent-Discovery.png)](docs/preview/brochure-en/07-Intelligent-Discovery.png) |
+| [![Artwork Metadata](docs/preview/brochure-en/08-Artwork-Metadata.png)](docs/preview/brochure-en/08-Artwork-Metadata.png) | [![Synchronized Lyrics](docs/preview/brochure-en/09-Synchronized-Lyrics.png)](docs/preview/brochure-en/09-Synchronized-Lyrics.png) |
+| [![Appearance Themes](docs/preview/brochure-en/10-Appearance-Themes.png)](docs/preview/brochure-en/10-Appearance-Themes.png) | [![Library Maintenance](docs/preview/brochure-en/11-Library-Maintenance.png)](docs/preview/brochure-en/11-Library-Maintenance.png) |
+| [![Windows Android Connectivity](docs/preview/brochure-en/12-Windows-Android-Connectivity.png)](docs/preview/brochure-en/12-Windows-Android-Connectivity.png) | [![System Integration](docs/preview/brochure-en/13-System-Integration.png)](docs/preview/brochure-en/13-System-Integration.png) |
 
-</details>
+[Russian edition (13 pages)](docs/preview/README.md#product-brochure-russian)
 
 > Private visual preview. Third-party media has not been cleared for public redistribution. Acoustic fingerprinting requires separately installed Chromaprint/fpcalc.
 

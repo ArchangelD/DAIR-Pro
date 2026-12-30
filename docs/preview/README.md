@@ -13,6 +13,19 @@
 | [![Appearance](interface/09-Appearance.png)](interface/09-Appearance.png) | [![Artwork](interface/10-Artwork.png)](interface/10-Artwork.png) |
 | [![Library layout](interface/11-Library-layout.png)](interface/11-Library-layout.png) | [![Animations](interface/12-Animations.png)](interface/12-Animations.png) |
 
+## Product brochure (English)
+
+![DAIR Pro cover](brochure-en/01-Cover.png)
+
+| | |
+|:---:|:---:|
+| [![HiFi Playback](brochure-en/02-HiFi-Playback.png)](brochure-en/02-HiFi-Playback.png) | [![Equalizer](brochure-en/03-Equalizer.png)](brochure-en/03-Equalizer.png) |
+| [![TinyASR Voice Control](brochure-en/04-TinyASR-Voice-Control.png)](brochure-en/04-TinyASR-Voice-Control.png) | [![Music Library](brochure-en/05-Music-Library.png)](brochure-en/05-Music-Library.png) |
+| [![Queue Playlists](brochure-en/06-Queue-Playlists.png)](brochure-en/06-Queue-Playlists.png) | [![Intelligent Discovery](brochure-en/07-Intelligent-Discovery.png)](brochure-en/07-Intelligent-Discovery.png) |
+| [![Artwork Metadata](brochure-en/08-Artwork-Metadata.png)](brochure-en/08-Artwork-Metadata.png) | [![Synchronized Lyrics](brochure-en/09-Synchronized-Lyrics.png)](brochure-en/09-Synchronized-Lyrics.png) |
+| [![Appearance Themes](brochure-en/10-Appearance-Themes.png)](brochure-en/10-Appearance-Themes.png) | [![Library Maintenance](brochure-en/11-Library-Maintenance.png)](brochure-en/11-Library-Maintenance.png) |
+| [![Windows Android Connectivity](brochure-en/12-Windows-Android-Connectivity.png)](brochure-en/12-Windows-Android-Connectivity.png) | [![System Integration](brochure-en/13-System-Integration.png)](brochure-en/13-System-Integration.png) |
+
 ## Product brochure (Russian)
 
 ![DAIR Pro cover](brochure-ru/01-Cover.png)
