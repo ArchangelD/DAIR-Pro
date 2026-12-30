@@ -11,7 +11,7 @@ A local desktop music player for Windows, built for personal music libraries and
 
 https://github.com/user-attachments/assets/de9e14b0-921c-4dc1-bd72-fdee9d3b70d0
 
-[Download the full 4K / 120 FPS trailer](https://github.com/ArchangelD/DAIR-Pro/raw/refs/heads/main/docs/preview/DAIR-Pro-Trailer-4K120-Preview.mp4).
+[Download the full 4K / 120 FPS trailer](https://github.com/LobachevD/DAIR-Pro/raw/refs/heads/main/docs/preview/DAIR-Pro-Trailer-4K120-Preview.mp4).
 
 Music: **Dominant** by **Punch Deck** ([original track](https://punchdeck.bandcamp.com/track/dominant), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Edited to a 60-second excerpt, with level adjustment and fades, synchronized to the trailer. No endorsement implied.
 
@@ -23,28 +23,59 @@ Click any preview to open the full-resolution image.
 
 ### Interface gallery (English)
 
-| | |
-|:---:|:---:|
-| [![Albums](docs/preview/thumbs/interface/01-Albums.webp)](docs/preview/interface/01-Albums.png) | [![Track list](docs/preview/thumbs/interface/02-Track-list.webp)](docs/preview/interface/02-Track-list.png) |
-| [![Equalizer](docs/preview/thumbs/interface/03-Equalizer.webp)](docs/preview/interface/03-Equalizer.png) | [![Audio output](docs/preview/thumbs/interface/04-Audio-output.webp)](docs/preview/interface/04-Audio-output.png) |
-| [![ReplayGain](docs/preview/thumbs/interface/05-ReplayGain.webp)](docs/preview/interface/05-ReplayGain.png) | [![Transitions](docs/preview/thumbs/interface/06-Transitions.webp)](docs/preview/interface/06-Transitions.png) |
-| [![Lyrics](docs/preview/thumbs/interface/07-Lyrics.webp)](docs/preview/interface/07-Lyrics.png) | [![Sleep timer](docs/preview/thumbs/interface/08-Sleep-timer.webp)](docs/preview/interface/08-Sleep-timer.png) |
-| [![Appearance](docs/preview/thumbs/interface/09-Appearance.webp)](docs/preview/interface/09-Appearance.png) | [![Artwork](docs/preview/thumbs/interface/10-Artwork.webp)](docs/preview/interface/10-Artwork.png) |
-| [![Library layout](docs/preview/thumbs/interface/11-Library-layout.webp)](docs/preview/interface/11-Library-layout.png) | [![Animations](docs/preview/thumbs/interface/12-Animations.webp)](docs/preview/interface/12-Animations.png) |
+<p align="center"><a href="docs/preview/interface/01-Albums.png"><img src="docs/preview/thumbs/interface/01-Albums.webp" alt="Albums" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/interface/02-Track-list.png"><img src="docs/preview/thumbs/interface/02-Track-list.webp" alt="Track list" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/interface/03-Equalizer.png"><img src="docs/preview/thumbs/interface/03-Equalizer.webp" alt="Equalizer" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/interface/04-Audio-output.png"><img src="docs/preview/thumbs/interface/04-Audio-output.webp" alt="Audio output" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/interface/05-ReplayGain.png"><img src="docs/preview/thumbs/interface/05-ReplayGain.webp" alt="ReplayGain" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/interface/06-Transitions.png"><img src="docs/preview/thumbs/interface/06-Transitions.webp" alt="Transitions" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/interface/07-Lyrics.png"><img src="docs/preview/thumbs/interface/07-Lyrics.webp" alt="Lyrics" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/interface/08-Sleep-timer.png"><img src="docs/preview/thumbs/interface/08-Sleep-timer.webp" alt="Sleep timer" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/interface/09-Appearance.png"><img src="docs/preview/thumbs/interface/09-Appearance.webp" alt="Appearance" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/interface/10-Artwork.png"><img src="docs/preview/thumbs/interface/10-Artwork.webp" alt="Artwork" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/interface/11-Library-layout.png"><img src="docs/preview/thumbs/interface/11-Library-layout.webp" alt="Library layout" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/interface/12-Animations.png"><img src="docs/preview/thumbs/interface/12-Animations.webp" alt="Animations" width="100%"></a></p>
+
 
 
 ### Product brochure (English) — 13 pages, including the cover
 
-| | |
-|:---:|:---:|
-| [![HiFi Playback](docs/preview/thumbs/brochure-en/02-HiFi-Playback.webp)](docs/preview/brochure-en/02-HiFi-Playback.png) | [![Equalizer](docs/preview/thumbs/brochure-en/03-Equalizer.webp)](docs/preview/brochure-en/03-Equalizer.png) |
-| [![TinyASR Voice Control](docs/preview/thumbs/brochure-en/04-TinyASR-Voice-Control.webp)](docs/preview/brochure-en/04-TinyASR-Voice-Control.png) | [![Music Library](docs/preview/thumbs/brochure-en/05-Music-Library.webp)](docs/preview/brochure-en/05-Music-Library.png) |
-| [![Queue Playlists](docs/preview/thumbs/brochure-en/06-Queue-Playlists.webp)](docs/preview/brochure-en/06-Queue-Playlists.png) | [![Intelligent Discovery](docs/preview/thumbs/brochure-en/07-Intelligent-Discovery.webp)](docs/preview/brochure-en/07-Intelligent-Discovery.png) |
-| [![Artwork Metadata](docs/preview/thumbs/brochure-en/08-Artwork-Metadata.webp)](docs/preview/brochure-en/08-Artwork-Metadata.png) | [![Synchronized Lyrics](docs/preview/thumbs/brochure-en/09-Synchronized-Lyrics.webp)](docs/preview/brochure-en/09-Synchronized-Lyrics.png) |
-| [![Appearance Themes](docs/preview/thumbs/brochure-en/10-Appearance-Themes.webp)](docs/preview/brochure-en/10-Appearance-Themes.png) | [![Library Maintenance](docs/preview/thumbs/brochure-en/11-Library-Maintenance.webp)](docs/preview/brochure-en/11-Library-Maintenance.png) |
-| [![Windows Android Connectivity](docs/preview/thumbs/brochure-en/12-Windows-Android-Connectivity.webp)](docs/preview/brochure-en/12-Windows-Android-Connectivity.png) | [![System Integration](docs/preview/thumbs/brochure-en/13-System-Integration.webp)](docs/preview/brochure-en/13-System-Integration.png) |
+<p align="center"><a href="docs/preview/brochure-en/02-HiFi-Playback.png"><img src="docs/preview/thumbs/brochure-en/02-HiFi-Playback.webp" alt="HiFi Playback" width="100%"></a></p>
 
-[Russian edition (13 pages)](docs/preview/README.md#product-brochure-russian)
+<p align="center"><a href="docs/preview/brochure-en/03-Equalizer.png"><img src="docs/preview/thumbs/brochure-en/03-Equalizer.webp" alt="Equalizer" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/brochure-en/04-TinyASR-Voice-Control.png"><img src="docs/preview/thumbs/brochure-en/04-TinyASR-Voice-Control.webp" alt="TinyASR Voice Control" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/brochure-en/05-Music-Library.png"><img src="docs/preview/thumbs/brochure-en/05-Music-Library.webp" alt="Music Library" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/brochure-en/06-Queue-Playlists.png"><img src="docs/preview/thumbs/brochure-en/06-Queue-Playlists.webp" alt="Queue Playlists" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/brochure-en/07-Intelligent-Discovery.png"><img src="docs/preview/thumbs/brochure-en/07-Intelligent-Discovery.webp" alt="Intelligent Discovery" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/brochure-en/08-Artwork-Metadata.png"><img src="docs/preview/thumbs/brochure-en/08-Artwork-Metadata.webp" alt="Artwork Metadata" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/brochure-en/09-Synchronized-Lyrics.png"><img src="docs/preview/thumbs/brochure-en/09-Synchronized-Lyrics.webp" alt="Synchronized Lyrics" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/brochure-en/10-Appearance-Themes.png"><img src="docs/preview/thumbs/brochure-en/10-Appearance-Themes.webp" alt="Appearance Themes" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/brochure-en/11-Library-Maintenance.png"><img src="docs/preview/thumbs/brochure-en/11-Library-Maintenance.webp" alt="Library Maintenance" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/brochure-en/12-Windows-Android-Connectivity.png"><img src="docs/preview/thumbs/brochure-en/12-Windows-Android-Connectivity.webp" alt="Windows Android Connectivity" width="100%"></a></p>
+
+<p align="center"><a href="docs/preview/brochure-en/13-System-Integration.png"><img src="docs/preview/thumbs/brochure-en/13-System-Integration.webp" alt="System Integration" width="100%"></a></p>
+
+
 
 > Album artwork and other third-party visual materials shown in screenshots belong to their respective rights holders and are not covered by the MIT code license. Acoustic fingerprinting requires separately installed Chromaprint/fpcalc.
 
