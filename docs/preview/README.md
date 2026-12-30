@@ -2,42 +2,44 @@
 
 [Back to overview](../../README.md)
 
+Click any preview to open the full-resolution image.
+
 ## Interface gallery (English)
 
 | | |
 |:---:|:---:|
-| [![Albums](interface/01-Albums.png)](interface/01-Albums.png) | [![Track list](interface/02-Track-list.png)](interface/02-Track-list.png) |
-| [![Equalizer](interface/03-Equalizer.png)](interface/03-Equalizer.png) | [![Audio output](interface/04-Audio-output.png)](interface/04-Audio-output.png) |
-| [![ReplayGain](interface/05-ReplayGain.png)](interface/05-ReplayGain.png) | [![Transitions](interface/06-Transitions.png)](interface/06-Transitions.png) |
-| [![Lyrics](interface/07-Lyrics.png)](interface/07-Lyrics.png) | [![Sleep timer](interface/08-Sleep-timer.png)](interface/08-Sleep-timer.png) |
-| [![Appearance](interface/09-Appearance.png)](interface/09-Appearance.png) | [![Artwork](interface/10-Artwork.png)](interface/10-Artwork.png) |
-| [![Library layout](interface/11-Library-layout.png)](interface/11-Library-layout.png) | [![Animations](interface/12-Animations.png)](interface/12-Animations.png) |
+| [![Albums](thumbs/interface/01-Albums.webp)](interface/01-Albums.png) | [![Track list](thumbs/interface/02-Track-list.webp)](interface/02-Track-list.png) |
+| [![Equalizer](thumbs/interface/03-Equalizer.webp)](interface/03-Equalizer.png) | [![Audio output](thumbs/interface/04-Audio-output.webp)](interface/04-Audio-output.png) |
+| [![ReplayGain](thumbs/interface/05-ReplayGain.webp)](interface/05-ReplayGain.png) | [![Transitions](thumbs/interface/06-Transitions.webp)](interface/06-Transitions.png) |
+| [![Lyrics](thumbs/interface/07-Lyrics.webp)](interface/07-Lyrics.png) | [![Sleep timer](thumbs/interface/08-Sleep-timer.webp)](interface/08-Sleep-timer.png) |
+| [![Appearance](thumbs/interface/09-Appearance.webp)](interface/09-Appearance.png) | [![Artwork](thumbs/interface/10-Artwork.webp)](interface/10-Artwork.png) |
+| [![Library layout](thumbs/interface/11-Library-layout.webp)](interface/11-Library-layout.png) | [![Animations](thumbs/interface/12-Animations.webp)](interface/12-Animations.png) |
 
 ## Product brochure (English)
 
-![DAIR Pro cover](brochure-en/01-Cover.png)
+[![DAIR Pro cover](thumbs/brochure-en/01-Cover.webp)](brochure-en/01-Cover.png)
 
 | | |
 |:---:|:---:|
-| [![HiFi Playback](brochure-en/02-HiFi-Playback.png)](brochure-en/02-HiFi-Playback.png) | [![Equalizer](brochure-en/03-Equalizer.png)](brochure-en/03-Equalizer.png) |
-| [![TinyASR Voice Control](brochure-en/04-TinyASR-Voice-Control.png)](brochure-en/04-TinyASR-Voice-Control.png) | [![Music Library](brochure-en/05-Music-Library.png)](brochure-en/05-Music-Library.png) |
-| [![Queue Playlists](brochure-en/06-Queue-Playlists.png)](brochure-en/06-Queue-Playlists.png) | [![Intelligent Discovery](brochure-en/07-Intelligent-Discovery.png)](brochure-en/07-Intelligent-Discovery.png) |
-| [![Artwork Metadata](brochure-en/08-Artwork-Metadata.png)](brochure-en/08-Artwork-Metadata.png) | [![Synchronized Lyrics](brochure-en/09-Synchronized-Lyrics.png)](brochure-en/09-Synchronized-Lyrics.png) |
-| [![Appearance Themes](brochure-en/10-Appearance-Themes.png)](brochure-en/10-Appearance-Themes.png) | [![Library Maintenance](brochure-en/11-Library-Maintenance.png)](brochure-en/11-Library-Maintenance.png) |
-| [![Windows Android Connectivity](brochure-en/12-Windows-Android-Connectivity.png)](brochure-en/12-Windows-Android-Connectivity.png) | [![System Integration](brochure-en/13-System-Integration.png)](brochure-en/13-System-Integration.png) |
+| [![HiFi Playback](thumbs/brochure-en/02-HiFi-Playback.webp)](brochure-en/02-HiFi-Playback.png) | [![Equalizer](thumbs/brochure-en/03-Equalizer.webp)](brochure-en/03-Equalizer.png) |
+| [![TinyASR Voice Control](thumbs/brochure-en/04-TinyASR-Voice-Control.webp)](brochure-en/04-TinyASR-Voice-Control.png) | [![Music Library](thumbs/brochure-en/05-Music-Library.webp)](brochure-en/05-Music-Library.png) |
+| [![Queue Playlists](thumbs/brochure-en/06-Queue-Playlists.webp)](brochure-en/06-Queue-Playlists.png) | [![Intelligent Discovery](thumbs/brochure-en/07-Intelligent-Discovery.webp)](brochure-en/07-Intelligent-Discovery.png) |
+| [![Artwork Metadata](thumbs/brochure-en/08-Artwork-Metadata.webp)](brochure-en/08-Artwork-Metadata.png) | [![Synchronized Lyrics](thumbs/brochure-en/09-Synchronized-Lyrics.webp)](brochure-en/09-Synchronized-Lyrics.png) |
+| [![Appearance Themes](thumbs/brochure-en/10-Appearance-Themes.webp)](brochure-en/10-Appearance-Themes.png) | [![Library Maintenance](thumbs/brochure-en/11-Library-Maintenance.webp)](brochure-en/11-Library-Maintenance.png) |
+| [![Windows Android Connectivity](thumbs/brochure-en/12-Windows-Android-Connectivity.webp)](brochure-en/12-Windows-Android-Connectivity.png) | [![System Integration](thumbs/brochure-en/13-System-Integration.webp)](brochure-en/13-System-Integration.png) |
 
 ## Product brochure (Russian)
 
-![DAIR Pro cover](brochure-ru/01-Cover.png)
+[![DAIR Pro cover](thumbs/brochure-ru/01-Cover.webp)](brochure-ru/01-Cover.png)
 
 | | |
 |:---:|:---:|
-| [![HiFi Playback](brochure-ru/02-HiFi-Playback.png)](brochure-ru/02-HiFi-Playback.png) | [![Equalizer](brochure-ru/03-Equalizer.png)](brochure-ru/03-Equalizer.png) |
-| [![TinyASR Voice Control](brochure-ru/04-TinyASR-Voice-Control.png)](brochure-ru/04-TinyASR-Voice-Control.png) | [![Music Library](brochure-ru/05-Music-Library.png)](brochure-ru/05-Music-Library.png) |
-| [![Queue Playlists](brochure-ru/06-Queue-Playlists.png)](brochure-ru/06-Queue-Playlists.png) | [![Intelligent Discovery](brochure-ru/07-Intelligent-Discovery.png)](brochure-ru/07-Intelligent-Discovery.png) |
-| [![Artwork Metadata](brochure-ru/08-Artwork-Metadata.png)](brochure-ru/08-Artwork-Metadata.png) | [![Synchronized Lyrics](brochure-ru/09-Synchronized-Lyrics.png)](brochure-ru/09-Synchronized-Lyrics.png) |
-| [![Appearance Themes](brochure-ru/10-Appearance-Themes.png)](brochure-ru/10-Appearance-Themes.png) | [![Library Maintenance](brochure-ru/11-Library-Maintenance.png)](brochure-ru/11-Library-Maintenance.png) |
-| [![Windows Android Connectivity](brochure-ru/12-Windows-Android-Connectivity.png)](brochure-ru/12-Windows-Android-Connectivity.png) | [![System Integration](brochure-ru/13-System-Integration.png)](brochure-ru/13-System-Integration.png) |
+| [![HiFi Playback](thumbs/brochure-ru/02-HiFi-Playback.webp)](brochure-ru/02-HiFi-Playback.png) | [![Equalizer](thumbs/brochure-ru/03-Equalizer.webp)](brochure-ru/03-Equalizer.png) |
+| [![TinyASR Voice Control](thumbs/brochure-ru/04-TinyASR-Voice-Control.webp)](brochure-ru/04-TinyASR-Voice-Control.png) | [![Music Library](thumbs/brochure-ru/05-Music-Library.webp)](brochure-ru/05-Music-Library.png) |
+| [![Queue Playlists](thumbs/brochure-ru/06-Queue-Playlists.webp)](brochure-ru/06-Queue-Playlists.png) | [![Intelligent Discovery](thumbs/brochure-ru/07-Intelligent-Discovery.webp)](brochure-ru/07-Intelligent-Discovery.png) |
+| [![Artwork Metadata](thumbs/brochure-ru/08-Artwork-Metadata.webp)](brochure-ru/08-Artwork-Metadata.png) | [![Synchronized Lyrics](thumbs/brochure-ru/09-Synchronized-Lyrics.webp)](brochure-ru/09-Synchronized-Lyrics.png) |
+| [![Appearance Themes](thumbs/brochure-ru/10-Appearance-Themes.webp)](brochure-ru/10-Appearance-Themes.png) | [![Library Maintenance](thumbs/brochure-ru/11-Library-Maintenance.webp)](brochure-ru/11-Library-Maintenance.png) |
+| [![Windows Android Connectivity](thumbs/brochure-ru/12-Windows-Android-Connectivity.webp)](brochure-ru/12-Windows-Android-Connectivity.png) | [![System Integration](thumbs/brochure-ru/13-System-Integration.webp)](brochure-ru/13-System-Integration.png) |
 
 Acoustic fingerprinting requires separately installed Chromaprint/fpcalc. Some screenshots were taken during pre-release development.
 
