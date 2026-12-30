@@ -1,0 +1,8 @@
+SuperEQ integration in D’AIR Pro
+Upstream: Foobar Equalizer 1.1, Naoki Shibata and Peter Pawlowski.
+https://www.foobar2000.org/equalizer
+https://www.foobar2000.org/sources/foo_dsp_eq.zip
+Original upstream source archive and unchanged headers are included. LGPL 2.1: see license.txt.
+adapter.cpp and build.cmd provide the standalone C ABI and build recipe.
+Build on Windows with Visual Studio 2022 C++ tools from the x64 Developer Command Prompt: cl /nologo /LD /O2 /EHsc /fp:precise /MT /std:c++17 adapter.cpp /link /OUT:SuperEQ.dll
+Replace the separate application-root SuperEQ.dll with an ABI-compatible x64 build while D’AIR Pro is closed. No relinking of D’AIR Pro is necessary.

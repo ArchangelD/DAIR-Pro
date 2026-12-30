@@ -1,0 +1,2048 @@
+[
+  [
+    "Закрыть",
+    "Close"
+  ],
+  [
+    "Треки",
+    "Tracks"
+  ],
+  [
+    "Альбомы",
+    "Albums"
+  ],
+  [
+    "Избранное",
+    "Favorites"
+  ],
+  [
+    "Библиотека",
+    "Library"
+  ],
+  [
+    "Коллекция",
+    "Collection"
+  ],
+  [
+    "История",
+    "History"
+  ],
+  [
+    "Волна",
+    "Wave"
+  ],
+  [
+    "Выход",
+    "Output"
+  ],
+  [
+    "Обработка",
+    "Processing"
+  ],
+  [
+    "Выключена",
+    "Off"
+  ],
+  [
+    "Выключен",
+    "Off"
+  ],
+  [
+    "Свернуть",
+    "Minimize"
+  ],
+  [
+    "Развернуть",
+    "Maximize"
+  ],
+  [
+    "Полный экран",
+    "Fullscreen"
+  ],
+  [
+    "Полный экран — скрыть панель задач (F11)",
+    "Fullscreen — hide taskbar (F11)"
+  ],
+  [
+    "Тема оформления",
+    "Appearance"
+  ],
+  [
+    "Профили ▾",
+    "Profiles ▾"
+  ],
+  [
+    "Профиль устройства и настройки",
+    "Device profile and settings"
+  ],
+  [
+    "Звук / без звука",
+    "Mute / unmute"
+  ],
+  [
+    "Громкость плеера",
+    "Player volume"
+  ],
+  [
+    "Громкость",
+    "Volume"
+  ],
+  [
+    "Виджет D’AIR Pro (Ctrl+M)",
+    "D’AIR Pro mini player (Ctrl+M)"
+  ],
+  [
+    "В Ы Б Р А Н Н Ы Й   Т Р Е К",
+    "S E L E C T E D   T R A C K"
+  ],
+  [
+    "С Е Й Ч А С   И Г Р А Е Т",
+    "N O W   P L A Y I N G"
+  ],
+  [
+    "С И Г Н А Л",
+    "S I G N A L"
+  ],
+  [
+    "Л О К А Л Ь Н А Я   К О Л Л Е К Ц И Я",
+    "L O C A L   C O L L E C T I O N"
+  ],
+  [
+    "К О Л Л Е К Ц И Я",
+    "C O L L E C T I O N"
+  ],
+  [
+    "Двойной щелчок — открыть обложку",
+    "Double-click to open artwork"
+  ],
+  [
+    "Выбери трек",
+    "Select a track"
+  ],
+  [
+    "Пресет EQ",
+    "EQ preset"
+  ],
+  [
+    "Формат выхода появится при воспроизведении",
+    "Output format will appear during playback"
+  ],
+  [
+    "Поиск по названию, исполнителю, альбому",
+    "Search by title, artist or album"
+  ],
+  [
+    "Поиск музыки",
+    "Search music"
+  ],
+  [
+    "Поиск по коллекции",
+    "Search collection"
+  ],
+  [
+    "Добавить папку…",
+    "Add folder…"
+  ],
+  [
+    "Добавить файлы…",
+    "Add files…"
+  ],
+  [
+    "Добавить",
+    "Add"
+  ],
+  [
+    "История прослушивания · двойной щелчок — воспроизвести с начала",
+    "Listening history · double-click to play from the beginning"
+  ],
+  [
+    "Похожие треки из коллекции",
+    "Similar tracks from your collection"
+  ],
+  [
+    "Обновить папку библиотеки",
+    "Refresh library folder"
+  ],
+  [
+    "0 треков",
+    "0 tracks"
+  ],
+  [
+    "Воспроизвести",
+    "Play"
+  ],
+  [
+    "Играть следующим",
+    "Play next"
+  ],
+  [
+    "Добавить в очередь",
+    "Add to queue"
+  ],
+  [
+    "В избранное / убрать",
+    "Add to / remove from favorites"
+  ],
+  [
+    "Убрать из библиотеки",
+    "Remove from library"
+  ],
+  [
+    "Название / исполнитель",
+    "Title / artist"
+  ],
+  [
+    "Формат",
+    "Format"
+  ],
+  [
+    "Время",
+    "Duration"
+  ],
+  [
+    "← Альбомы",
+    "← Albums"
+  ],
+  [
+    "Выбери альбом",
+    "Select an album"
+  ],
+  [
+    "Версия альбома: издание, формат и папка. Выбор не запускает воспроизведение.",
+    "Album version: edition, format and folder. Selecting it does not start playback."
+  ],
+  [
+    "Название",
+    "Title"
+  ],
+  [
+    "Выбери или включи трек, чтобы увидеть похожие записи",
+    "Select or play a track to see similar music"
+  ],
+  [
+    "Включить волну",
+    "Start Wave"
+  ],
+  [
+    "Добавить похожие треки в очередь",
+    "Add similar tracks to queue"
+  ],
+  [
+    "Очистить историю",
+    "Clear history"
+  ],
+  [
+    "Фильтры ▾",
+    "Filters ▾"
+  ],
+  [
+    "Период",
+    "Period"
+  ],
+  [
+    "Все даты",
+    "All dates"
+  ],
+  [
+    "Сегодня",
+    "Today"
+  ],
+  [
+    "Последние 7 дней",
+    "Last 7 days"
+  ],
+  [
+    "Последние 30 дней",
+    "Last 30 days"
+  ],
+  [
+    "Выбрать дату",
+    "Choose date"
+  ],
+  [
+    "Дата прослушивания",
+    "Date played"
+  ],
+  [
+    "Исполнитель",
+    "Artist"
+  ],
+  [
+    "Фильтр по исполнителю",
+    "Filter by artist"
+  ],
+  [
+    "Сбросить фильтры",
+    "Reset filters"
+  ],
+  [
+    "Воспроизвести с начала",
+    "Play from the beginning"
+  ],
+  [
+    "Продолжить с позиции",
+    "Resume from position"
+  ],
+  [
+    "Открыть альбом",
+    "Open album"
+  ],
+  [
+    "Трек / альбом",
+    "Track / album"
+  ],
+  [
+    "Позиция",
+    "Position"
+  ],
+  [
+    "История пока пуста",
+    "History is empty"
+  ],
+  [
+    "Запусти музыку — прослушанные треки появятся здесь",
+    "Play music and your listening history will appear here"
+  ],
+  [
+    "Твоя музыка — здесь",
+    "Your music belongs here"
+  ],
+  [
+    "Добавь папку с музыкой или перетащи файлы",
+    "Add a music folder or drag files here"
+  ],
+  [
+    "Добавить папку",
+    "Add folder"
+  ],
+  [
+    "Открыть аудиотракт: файл, обработка и аудиовыход",
+    "Open signal path: file, processing and output"
+  ],
+  [
+    "Открыть аудиотракт",
+    "Open signal path"
+  ],
+  [
+    "Подробный аудиотракт",
+    "Detailed signal path"
+  ],
+  [
+    "Добавь музыку, чтобы начать",
+    "Add music to get started"
+  ],
+  [
+    "Перемешивание",
+    "Shuffle"
+  ],
+  [
+    "Предыдущий",
+    "Previous"
+  ],
+  [
+    "Воспроизвести / пауза",
+    "Play / pause"
+  ],
+  [
+    "Следующий",
+    "Next"
+  ],
+  [
+    "Стоп — с начала трека",
+    "Stop and return to start"
+  ],
+  [
+    "Остановить воспроизведение",
+    "Stop playback"
+  ],
+  [
+    "Повтор выключен",
+    "Repeat off"
+  ],
+  [
+    "Без пауз",
+    "Gapless"
+  ],
+  [
+    "Переход без остановки выхода для записей одного PCM-формата",
+    "Keep the output open between tracks with the same PCM format"
+  ],
+  [
+    "Сравнить два пресета EQ",
+    "Compare two EQ presets"
+  ],
+  [
+    "Эквалайзер и пресеты",
+    "Equalizer and presets"
+  ],
+  [
+    "Очередь",
+    "Queue"
+  ],
+  [
+    "Настройки воспроизведения",
+    "Playback settings"
+  ],
+  [
+    "Очередь воспроизведения",
+    "Playback queue"
+  ],
+  [
+    "Параметры",
+    "Settings"
+  ],
+  [
+    "Оформление — D’AIR Pro",
+    "Appearance — D’AIR Pro"
+  ],
+  [
+    "Оформление",
+    "Appearance"
+  ],
+  [
+    "Акцентный цвет",
+    "Accent color"
+  ],
+  [
+    "Размытие стекла обеспечивает Windows. Темы и цвета не меняют обработку звука.",
+    "Glass blur is provided by Windows. Themes and colors do not change audio processing."
+  ],
+  [
+    "Настройки оформления…",
+    "Appearance settings…"
+  ],
+  [
+    "Тема · ",
+    "Theme · "
+  ],
+  [
+    "Обложка трека",
+    "Track artwork"
+  ],
+  [
+    "Обложка встроена: ",
+    "Artwork embedded: "
+  ],
+  [
+    "Найти обложки",
+    "Find artwork"
+  ],
+  [
+    "Выбрать файл…",
+    "Choose file…"
+  ],
+  [
+    "Встроить в музыкальный файл",
+    "Embed in audio file"
+  ],
+  [
+    "Обложка трека — D’AIR Pro",
+    "Track artwork — D’AIR Pro"
+  ],
+  [
+    "Выбери обложку",
+    "Select artwork"
+  ],
+  [
+    "Проверь изображение и нажми «Встроить в музыкальный файл».",
+    "Review the image and click “Embed in audio file”."
+  ],
+  [
+    "Не удалось прочитать изображение: ",
+    "Could not read image: "
+  ],
+  [
+    "Ищу по тегам… При задержке сервиса повторю запрос с паузой.",
+    "Searching tags… A delayed request will be retried."
+  ],
+  [
+    "Загружаю обложку: ",
+    "Loading artwork: "
+  ],
+  [
+    "Поиск недоступен: ",
+    "Search unavailable: "
+  ],
+  [
+    "Загружаю обложку…",
+    "Loading artwork…"
+  ],
+  [
+    "Для этого издания обложки нет. Выбери другое или локальный файл.",
+    "No artwork for this release. Choose another release or a local file."
+  ],
+  [
+    "Не удалось загрузить обложку: ",
+    "Could not load artwork: "
+  ],
+  [
+    "Обложка встроена в музыкальный файл.",
+    "Artwork embedded in the audio file."
+  ],
+  [
+    "Запись отменена.",
+    "Writing canceled."
+  ],
+  [
+    "Не удалось записать обложку: ",
+    "Could not write artwork: "
+  ],
+  [
+    "Отменяю запись…",
+    "Canceling write…"
+  ],
+  [
+    "Аудиотракт — D’AIR Pro",
+    "Signal path — D’AIR Pro"
+  ],
+  [
+    "Фоновые задачи",
+    "Background tasks"
+  ],
+  [
+    "Фоновые задачи…",
+    "Background tasks…"
+  ],
+  [
+    "Все фоновые задачи завершены.",
+    "All background tasks are complete."
+  ],
+  [
+    "Фоновые задачи — D’AIR Pro",
+    "Background tasks — D’AIR Pro"
+  ],
+  [
+    "Размер обложек",
+    "Cover size"
+  ],
+  [
+    "Настроить масштаб…",
+    "Adjust cover size…"
+  ],
+  [
+    "Отменить последнее действие",
+    "Undo last action"
+  ],
+  [
+    "Отменить изменение очереди",
+    "Undo queue change"
+  ],
+  [
+    "Отменено: ",
+    "Undone: "
+  ],
+  [
+    "Настроить профили…",
+    "Manage profiles…"
+  ],
+  [
+    "Профиль: ",
+    "Profile: "
+  ],
+  [
+    "Не удалось выбрать профиль: ",
+    "Could not select profile: "
+  ],
+  [
+    "Воспроизведение на паузе",
+    "Playback paused"
+  ],
+  [
+    "Выбери выход для продолжения",
+    "Choose an output to continue"
+  ],
+  [
+    "Обновить",
+    "Refresh"
+  ],
+  [
+    "Продолжить",
+    "Continue"
+  ],
+  [
+    "Не удалось открыть выход. Проверь устройство и режим.",
+    "Could not open output. Check the device and mode."
+  ],
+  [
+    "Паспорт трека — D’AIR Pro",
+    "Track details — D’AIR Pro"
+  ],
+  [
+    "Паспорт трека…",
+    "Track details…"
+  ],
+  [
+    "Обложки и буклет…",
+    "Artwork and booklet…"
+  ],
+  [
+    "Сортировка коллекции",
+    "Sort collection"
+  ],
+  [
+    "Не удалось открыть подробности: ",
+    "Could not open details: "
+  ],
+  [
+    "Предыдущее изображение · ←",
+    "Previous image · ←"
+  ],
+  [
+    "Следующее изображение · →",
+    "Next image · →"
+  ],
+  [
+    "Обложка — D’AIR Pro",
+    "Artwork — D’AIR Pro"
+  ],
+  [
+    "В тегах и папке альбома нет доступных изображений.",
+    "No images are available in the tags or album folder."
+  ],
+  [
+    "Не удалось открыть обложку.",
+    "Could not open artwork."
+  ],
+  [
+    "Включить EQ профиля",
+    "Enable profile EQ"
+  ],
+  [
+    "Профили устройств — D’AIR Pro",
+    "Device profiles — D’AIR Pro"
+  ],
+  [
+    "Профили устройств",
+    "Device profiles"
+  ],
+  [
+    "Укажи название и доступный выход.",
+    "Enter a name and select an available output."
+  ],
+  [
+    "Профиль сохранён: ",
+    "Profile saved: "
+  ],
+  [
+    "Убрать отмеченные из списка",
+    "Remove selected from list"
+  ],
+  [
+    "Поиск дублей — D’AIR Pro",
+    "Duplicate search — D’AIR Pro"
+  ],
+  [
+    "Поиск дублей",
+    "Duplicate search"
+  ],
+  [
+    "Проверяется текущий список. Отметь записи, которые хочешь убрать. Музыкальные файлы сохраняются.",
+    "The current list is being checked. Select entries to remove. Music files are kept."
+  ],
+  [
+    "В каждой группе оставь хотя бы одну запись.",
+    "Keep at least one entry in each group."
+  ],
+  [
+    "Список изменился. Нажми «Проверить снова».",
+    "The list changed. Click “Check again”."
+  ],
+  [
+    "Проверить снова",
+    "Check again"
+  ],
+  [
+    "Проверка",
+    "Check"
+  ],
+  [
+    "Найти дубли…",
+    "Find duplicates…"
+  ],
+  [
+    "Выровнять уровень A/B",
+    "Match A/B levels"
+  ],
+  [
+    "Слушать A",
+    "Listen to A"
+  ],
+  [
+    "Слушать B",
+    "Listen to B"
+  ],
+  [
+    "Сравнение EQ — D’AIR Pro",
+    "EQ comparison — D’AIR Pro"
+  ],
+  [
+    "Сравнение EQ",
+    "EQ comparison"
+  ],
+  [
+    "Текущие → A",
+    "Current → A"
+  ],
+  [
+    "Уровень пресетов без выравнивания.",
+    "Preset levels without matching."
+  ],
+  [
+    "Выбери трек для выравнивания уровня.",
+    "Select a track to match levels."
+  ],
+  [
+    "Оцениваю уровень на одном фрагменте записи…",
+    "Measuring level on a track segment…"
+  ],
+  [
+    "Трек сменился. Нажми A или B для нового сравнения.",
+    "Track changed. Press A or B to compare again."
+  ],
+  [
+    "Не удалось оценить уровень: ",
+    "Could not measure level: "
+  ],
+  [
+    "Включить эквалайзер",
+    "Enable equalizer"
+  ],
+  [
+    "Автозапас уровня",
+    "Automatic headroom"
+  ],
+  [
+    "Свои настройки",
+    "Custom settings"
+  ],
+  [
+    "Название своего пресета",
+    "Custom preset name"
+  ],
+  [
+    "Эквалайзер — D’AIR Pro",
+    "Equalizer — D’AIR Pro"
+  ],
+  [
+    "Эквалайзер",
+    "Equalizer"
+  ],
+  [
+    "Пресет",
+    "Preset"
+  ],
+  [
+    "Избранные пресеты",
+    "Favorite presets"
+  ],
+  [
+    "Ширина стерео",
+    "Stereo width"
+  ],
+  [
+    "Баланс L / R",
+    "L / R balance"
+  ],
+  [
+    "Ровно",
+    "Flat"
+  ],
+  [
+    "Экспорт пресета",
+    "Export preset"
+  ],
+  [
+    "Удалить",
+    "Delete"
+  ],
+  [
+    "Сбросить",
+    "Reset"
+  ],
+  [
+    "Каталог…",
+    "Catalog…"
+  ],
+  [
+    "Все",
+    "All"
+  ],
+  [
+    "Избранные",
+    "Favorites"
+  ],
+  [
+    "Сохранить свой",
+    "Save custom"
+  ],
+  [
+    "Загрузить…",
+    "Load…"
+  ],
+  [
+    "Экспорт…",
+    "Export…"
+  ],
+  [
+    "18 полос",
+    "18 bands"
+  ],
+  [
+    "Параметрический",
+    "Parametric"
+  ],
+  [
+    "Удалить полосу",
+    "Delete band"
+  ],
+  [
+    "Найти перемещённую музыку…",
+    "Find moved music…"
+  ],
+  [
+    "Где теперь находится музыка?",
+    "Where is the music now?"
+  ],
+  [
+    "Восстановить выбранные связи",
+    "Restore selected links"
+  ],
+  [
+    "Добавить выбранную папку в библиотеку, сохранив существующие папки",
+    "Add selected folder to library and keep existing folders"
+  ],
+  [
+    "Поиск перемещённой музыки отменён.",
+    "Moved music search canceled."
+  ],
+  [
+    "Не удалось восстановить связи: ",
+    "Could not restore links: "
+  ],
+  [
+    "Проверка FLAC · D’AIR Pro",
+    "FLAC check · D’AIR Pro"
+  ],
+  [
+    "Проверка не изменяет музыкальные файлы.",
+    "The check does not modify music files."
+  ],
+  [
+    "Остановить",
+    "Stop"
+  ],
+  [
+    "Файл",
+    "File"
+  ],
+  [
+    "Результат",
+    "Result"
+  ],
+  [
+    "Не удалось завершить проверку",
+    "Could not complete the check"
+  ],
+  [
+    "Выбрать папку библиотеки…",
+    "Choose library folder…"
+  ],
+  [
+    "Папки библиотеки…",
+    "Library folders…"
+  ],
+  [
+    "Обновить библиотеку",
+    "Refresh library"
+  ],
+  [
+    "Папка библиотеки D’AIR Pro",
+    "D’AIR Pro library folder"
+  ],
+  [
+    "Не удалось открыть папку библиотеки: ",
+    "Could not open library folder: "
+  ],
+  [
+    "Поиск по истории",
+    "Search history"
+  ],
+  [
+    "Альбом не найден в текущем списке.",
+    "Album not found in the current list."
+  ],
+  [
+    "История очищена. Музыкальные файлы сохранены.",
+    "History cleared. Music files were kept."
+  ],
+  [
+    "Сохранить отчёт…",
+    "Save report…"
+  ],
+  [
+    "Теги…",
+    "Tags…"
+  ],
+  [
+    "Обложка…",
+    "Artwork…"
+  ],
+  [
+    "Показать файл",
+    "Show file"
+  ],
+  [
+    "Проверка библиотеки — D’AIR Pro",
+    "Library check — D’AIR Pro"
+  ],
+  [
+    "Проверка библиотеки",
+    "Library check"
+  ],
+  [
+    "Сохранить отчёт проверки",
+    "Save check report"
+  ],
+  [
+    "Не удалось сохранить отчёт: ",
+    "Could not save report: "
+  ],
+  [
+    "Отменить проверку",
+    "Cancel check"
+  ],
+  [
+    "Подготовка проверки…",
+    "Preparing check…"
+  ],
+  [
+    "Проверка отменена. Предыдущий отчёт сохранён.",
+    "Check canceled. The previous report was kept."
+  ],
+  [
+    "Проверка не завершена: ",
+    "Check incomplete: "
+  ],
+  [
+    "Проверить библиотеку…",
+    "Check library…"
+  ],
+  [
+    "Папки библиотеки — D’AIR Pro",
+    "Library folders — D’AIR Pro"
+  ],
+  [
+    "Добавить папки…",
+    "Add folders…"
+  ],
+  [
+    "Папки с музыкой",
+    "Music folders"
+  ],
+  [
+    "Открыть плейлист…",
+    "Open playlist…"
+  ],
+  [
+    "Сохранить текущий список…",
+    "Save current list…"
+  ],
+  [
+    "Треки и версии альбома…",
+    "Album tracks and versions…"
+  ],
+  [
+    "Проверить FLAC альбома…",
+    "Check album FLAC…"
+  ],
+  [
+    "Показать файл в проводнике",
+    "Show file in Explorer"
+  ],
+  [
+    "Проверить FLAC…",
+    "Check FLAC…"
+  ],
+  [
+    "Открыть плейлист",
+    "Open playlist"
+  ],
+  [
+    "Сначала добавь музыку в список.",
+    "Add music to the list first."
+  ],
+  [
+    "Сохранить текущий список",
+    "Save current list"
+  ],
+  [
+    "Сначала открой трек",
+    "Open a track first"
+  ],
+  [
+    "Управлять закладками…",
+    "Manage bookmarks…"
+  ],
+  [
+    "Отмена",
+    "Cancel"
+  ],
+  [
+    "Сохранить",
+    "Save"
+  ],
+  [
+    "Этот трек уже воспроизводится.",
+    "This track is already playing."
+  ],
+  [
+    "Поиск по волне",
+    "Search Wave"
+  ],
+  [
+    "Волна по треку",
+    "Track Wave"
+  ],
+  [
+    "Подготовка…",
+    "Preparing…"
+  ],
+  [
+    "В альбоме нет треков",
+    "The album has no tracks"
+  ],
+  [
+    "Похожих треков по исполнителю или жанру в текущей коллекции не найдено.",
+    "No similar tracks by artist or genre found in the current collection."
+  ],
+  [
+    "Дождись завершения текущей операции.",
+    "Wait for the current operation to finish."
+  ],
+  [
+    "Дождись завершения добавления.",
+    "Wait for adding to finish."
+  ],
+  [
+    "Дождись завершения текущего добавления.",
+    "Wait for the current import to finish."
+  ],
+  [
+    "Чтение аудио задерживается · подробности в диагностике",
+    "Audio read is delayed · see diagnostics for details"
+  ],
+  [
+    "ASIO-выход недоступен. Выбери устройство или профиль.",
+    "ASIO output unavailable. Select a device or profile."
+  ],
+  [
+    "Устройства вывода недоступны. Проверь их в настройках.",
+    "Output devices unavailable. Check settings."
+  ],
+  [
+    "Не удалось добавить музыку: ",
+    "Could not add music: "
+  ],
+  [
+    "Добавить музыку",
+    "Add music"
+  ],
+  [
+    "Выбрать папку с музыкой",
+    "Choose a music folder"
+  ],
+  [
+    "Воспроизведение не началось: ",
+    "Playback did not start: "
+  ],
+  [
+    "Очередь завершена",
+    "Queue finished"
+  ],
+  [
+    "Чтение аудио задерживается · перемотка будет доступна после его завершения",
+    "Audio read is delayed · seeking will be available once it finishes"
+  ],
+  [
+    "Не удалось перемотать: ",
+    "Could not seek: "
+  ],
+  [
+    "Выход выбран. Нажми Play для продолжения.",
+    "Output selected. Press Play to continue."
+  ],
+  [
+    "Не удалось сохранить библиотеку: ",
+    "Could not save library: "
+  ],
+  [
+    "Завершаю чтение перед закрытием…",
+    "Finishing disk read before closing…"
+  ],
+  [
+    "D’AIR Pro · Виджет",
+    "D’AIR Pro · Mini player"
+  ],
+  [
+    "Громкость и оформление",
+    "Volume and appearance"
+  ],
+  [
+    "Настройки виджета",
+    "Mini player settings"
+  ],
+  [
+    "Закрепить поверх окон",
+    "Always on top"
+  ],
+  [
+    "Полный плеер (Ctrl+M)",
+    "Full player (Ctrl+M)"
+  ],
+  [
+    "Выбери музыку",
+    "Select music"
+  ],
+  [
+    "Перемотка",
+    "Seek"
+  ],
+  [
+    "Громкость виджета",
+    "Mini player volume"
+  ],
+  [
+    "Аудиотракт…",
+    "Signal path…"
+  ],
+  [
+    "Оформление…",
+    "Appearance…"
+  ],
+  [
+    "Закрыть D’AIR Pro",
+    "Close D’AIR Pro"
+  ],
+  [
+    "Предотвращать перегрузку по пику",
+    "Prevent peak clipping"
+  ],
+  [
+    "Запоминать настройки каждого выхода",
+    "Remember settings for each output"
+  ],
+  [
+    "Анализировать записи без тегов",
+    "Analyze tracks without tags"
+  ],
+  [
+    "Воспроизведение — D’AIR Pro",
+    "Playback — D’AIR Pro"
+  ],
+  [
+    "Воспроизведение",
+    "Playback"
+  ],
+  [
+    "Режим",
+    "Mode"
+  ],
+  [
+    "Устройство",
+    "Device"
+  ],
+  [
+    "Первый канал ASIO",
+    "First ASIO channel"
+  ],
+  [
+    "Многоканальные записи · 5.1 / 7.1",
+    "Multichannel recordings · 5.1 / 7.1"
+  ],
+  [
+    "Выравнивание громкости",
+    "Loudness normalization"
+  ],
+  [
+    "Анализировать текущий список",
+    "Analyze current list"
+  ],
+  [
+    "Таймер",
+    "Sleep timer"
+  ],
+  [
+    "Начать отсчёт заново",
+    "Restart timer"
+  ],
+  [
+    "Перезапуск после «Применить»",
+    "Restarts after “Apply”"
+  ],
+  [
+    "Для этого режима нет устройств. Выбери другой режим.",
+    "No devices for this mode. Choose another mode."
+  ],
+  [
+    "Не удалось прочитать устройства: ",
+    "Could not read devices: "
+  ],
+  [
+    "Диагностика звука — D’AIR Pro",
+    "Audio diagnostics — D’AIR Pro"
+  ],
+  [
+    "Диагностика звука…",
+    "Audio diagnostics…"
+  ],
+  [
+    "Копировать событие",
+    "Copy event"
+  ],
+  [
+    "Сохранить журнал…",
+    "Save log…"
+  ],
+  [
+    "Сохранить диагностику",
+    "Save diagnostics"
+  ],
+  [
+    "Событий пока нет. Журнал хранит последние 100 событий локально.",
+    "No events yet. The last 100 events are stored locally."
+  ],
+  [
+    "Настройки и диагностика",
+    "Settings and diagnostics"
+  ],
+  [
+    "Резервная копия настроек…",
+    "Settings backup…"
+  ],
+  [
+    "Поиск по названию пресета",
+    "Search preset names"
+  ],
+  [
+    "Сохранить выбор",
+    "Save selection"
+  ],
+  [
+    "Использовать выбранный пресет после закрытия каталога и следующего запуска",
+    "Use the selected preset after closing the catalog and next launch"
+  ],
+  [
+    "Каталог пресетов — D’AIR Pro",
+    "Preset catalog — D’AIR Pro"
+  ],
+  [
+    "Каталог пресетов",
+    "Preset catalog"
+  ],
+  [
+    "Поиск пресета",
+    "Search presets"
+  ],
+  [
+    "Импорт…",
+    "Import…"
+  ],
+  [
+    "Прослушивание: ",
+    "Previewing: "
+  ],
+  [
+    "Сохранён: ",
+    "Saved: "
+  ],
+  [
+    "Пресет удалён: ",
+    "Preset deleted: "
+  ],
+  [
+    "Импорт пресета",
+    "Import preset"
+  ],
+  [
+    "Не удалось импортировать: ",
+    "Could not import: "
+  ],
+  [
+    "Отменить удаление",
+    "Undo deletion"
+  ],
+  [
+    "Вернуть встроенные",
+    "Restore built-in"
+  ],
+  [
+    "Выбрать пресет · поиск, категории и удаление",
+    "Select preset · search, categories and deletion"
+  ],
+  [
+    "Поиск пресета…",
+    "Search presets…"
+  ],
+  [
+    "Сохранить очередь…",
+    "Save queue…"
+  ],
+  [
+    "Очистить",
+    "Clear"
+  ],
+  [
+    "Восстанавливать очередь после закрытия",
+    "Restore queue after closing"
+  ],
+  [
+    "Сохранить очередь в плейлист",
+    "Save queue as playlist"
+  ],
+  [
+    "Не удалось сохранить очередь: ",
+    "Could not save queue: "
+  ],
+  [
+    "Убрать границы фрагмента",
+    "Clear segment boundaries"
+  ],
+  [
+    "Восстанавливать последний сеанс",
+    "Restore last session"
+  ],
+  [
+    "Последний сеанс восстановлен · нажми Play для продолжения",
+    "Last session restored · press Play to continue"
+  ],
+  [
+    "Восстановить выбранную копию",
+    "Restore selected backup"
+  ],
+  [
+    "Резервная копия — D’AIR Pro",
+    "Backup — D’AIR Pro"
+  ],
+  [
+    "Настройки в одном файле",
+    "Settings in one file"
+  ],
+  [
+    "Сохранить резервную копию…",
+    "Save backup…"
+  ],
+  [
+    "Выбрать копию для восстановления…",
+    "Choose backup to restore…"
+  ],
+  [
+    "Сохранить настройки D’AIR Pro",
+    "Save D’AIR Pro settings"
+  ],
+  [
+    "Резервная копия сохранена.",
+    "Backup saved."
+  ],
+  [
+    "Выбрать настройки D’AIR Pro",
+    "Choose D’AIR Pro settings"
+  ],
+  [
+    "Копия проверена. Для применения нажми «Восстановить».",
+    "Backup verified. Click “Restore” to apply."
+  ],
+  [
+    "Копия не загружена: ",
+    "Backup not loaded: "
+  ],
+  [
+    "Не удалось восстановить: ",
+    "Could not restore: "
+  ],
+  [
+    "Умные плейлисты — D’AIR Pro",
+    "Smart playlists — D’AIR Pro"
+  ],
+  [
+    "Сначала сохрани условия поиска.",
+    "Save search criteria first."
+  ],
+  [
+    "Плейлист открыт. Новые подходящие треки появятся автоматически.",
+    "Playlist opened. New matching tracks will appear automatically."
+  ],
+  [
+    "Плейлист удалён. Музыкальные файлы сохранены.",
+    "Playlist deleted. Music files were kept."
+  ],
+  [
+    "Условия поиска",
+    "Search criteria"
+  ],
+  [
+    "Новая подборка",
+    "New selection"
+  ],
+  [
+    "Источник: ",
+    "Source: "
+  ],
+  [
+    "Укажи название и условия поиска.",
+    "Enter a name and search criteria."
+  ],
+  [
+    "Плейлист с таким названием уже есть.",
+    "A playlist with this name already exists."
+  ],
+  [
+    "Условия сохранены.",
+    "Criteria saved."
+  ],
+  [
+    "Умные плейлисты",
+    "Smart playlists"
+  ],
+  [
+    "Создать / изменить…",
+    "Create / edit…"
+  ],
+  [
+    "Сохранить поиск как умный плейлист…",
+    "Save search as smart playlist…"
+  ],
+  [
+    "Умный плейлист: ",
+    "Smart playlist: "
+  ],
+  [
+    "Записать в музыкальные файлы",
+    "Write to audio files"
+  ],
+  [
+    "Редактор тегов — D’AIR Pro",
+    "Tag editor — D’AIR Pro"
+  ],
+  [
+    "Завершаю текущую операцию…",
+    "Finishing current operation…"
+  ],
+  [
+    "Читаю текущие теги…",
+    "Reading current tags…"
+  ],
+  [
+    "Измени нужные поля и нажми «Записать в музыкальные файлы».",
+    "Edit fields and click “Write to audio files”."
+  ],
+  [
+    "Не удалось прочитать теги: ",
+    "Could not read tags: "
+  ],
+  [
+    "Запись не завершена: ",
+    "Writing incomplete: "
+  ],
+  [
+    "Редактировать теги…",
+    "Edit tags…"
+  ],
+  [
+    "Не удалось перетащить файл. Попробуй ещё раз.",
+    "Could not drag file. Try again."
+  ],
+  [
+    "Ожидаю завершения чтения с диска · интерфейс остаётся доступным",
+    "Waiting for disk read · interface remains responsive"
+  ],
+  [
+    "Сон компьютера · воспроизведение на паузе",
+    "Computer sleeping · playback paused"
+  ],
+  [
+    "Применить",
+    "Apply"
+  ],
+  [
+    "Выбери доступное устройство.",
+    "Select an available device."
+  ],
+  [
+    "С канала 1 · у Juli@ аналоговые выходы",
+    "From channel 1 · Juli@ analog outputs"
+  ],
+  [
+    "С канала 3 · у Juli@ цифровые выходы",
+    "From channel 3 · Juli@ digital outputs"
+  ],
+  [
+    "Авто · по числу каналов выхода",
+    "Auto · based on output channel count"
+  ],
+  [
+    "Стерео · сведение",
+    "Stereo · downmix"
+  ],
+  [
+    "Многоканальный · без сведения",
+    "Multichannel · no downmix"
+  ],
+  [
+    "По треку",
+    "Track"
+  ],
+  [
+    "По альбому",
+    "Album"
+  ],
+  [
+    "Через 30 минут",
+    "After 30 minutes"
+  ],
+  [
+    "Через 60 минут",
+    "After 60 minutes"
+  ],
+  [
+    "После окончания текущего трека",
+    "After current track ends"
+  ],
+  [
+    "Таймер выключен",
+    "Timer off"
+  ],
+  [
+    "Свой EQ",
+    "Custom EQ"
+  ],
+  [
+    "Жанр: ",
+    "Genre: "
+  ],
+  [
+    "Пауза",
+    "Paused"
+  ],
+  [
+    "Все треки",
+    "All tracks"
+  ],
+  [
+    "Доступен",
+    "Available"
+  ],
+  [
+    "Недоступно",
+    "Unavailable"
+  ],
+  [
+    "Поиск",
+    "Search"
+  ],
+  [
+    "Сохранить изменения",
+    "Save changes"
+  ],
+  [
+    "Изменить",
+    "Edit"
+  ],
+  [
+    "Добавить полосу",
+    "Add band"
+  ],
+  [
+    "Выбор языка",
+    "Language"
+  ],
+  [
+    "Язык интерфейса",
+    "Interface language"
+  ],
+  [
+    "Русский",
+    "Russian"
+  ],
+  [
+    "Английский",
+    "English"
+  ],
+  [
+    "Язык сохранён. Перезапусти D’AIR Pro, чтобы применить перевод.",
+    "Language saved. Restart D’AIR Pro to apply it."
+  ],
+  [
+    "Включить автоматический запас уровня",
+    "Enable automatic headroom"
+  ],
+  [
+    "100% — исходное · только стереозаписи",
+    "100% — original · stereo recordings only"
+  ],
+  [
+    "Баланс каналов: ослабляет противоположный канал, без усиления. Работает независимо от EQ; только стерео.",
+    "Channel balance reduces the opposite channel without amplification. Independent of EQ; stereo only."
+  ],
+  [
+    "100% — исходное стерео; расширение слабее на низких частотах",
+    "100% — original stereo; widening is weaker at low frequencies"
+  ],
+  [
+    "Выбор слева открывает редактирование. Для переключения звука нажми «Сохранить и выбрать».",
+    "Select a profile on the left to edit it. To switch output, click “Save and select”."
+  ],
+  [
+    "A и B переключают EQ текущего трека. Уровень оценивается по одному фрагменту записи.",
+    "A and B switch EQ for the current track. Level is measured on one segment."
+  ],
+  [
+    "Сведения",
+    "Information"
+  ],
+  [
+    "В выбранной папке нет музыки",
+    "No music in the selected folder"
+  ],
+  [
+    "Нет подходящих треков",
+    "No matching tracks"
+  ],
+  [
+    "Выбери другую папку или обнови библиотеку",
+    "Choose another folder or refresh the library"
+  ],
+  [
+    "Попробуй другой поиск или раздел библиотеки",
+    "Try another search or library section"
+  ],
+  [
+    "Изменения языка применятся после перезапуска.",
+    "Language changes take effect after restarting."
+  ],
+  [
+    "Аудиотракт",
+    "Signal path"
+  ],
+  [
+    "Устройство отключено · воспроизведение заблокировано",
+    "Device disconnected · playback blocked"
+  ],
+  [
+    "Подготовка трека",
+    "Preparing track"
+  ],
+  [
+    "Воспроизведение не запущено",
+    "Playback not started"
+  ],
+  [
+    "Сначала выбери музыкальный файл.",
+    "Select an audio file first."
+  ],
+  [
+    "Декодирование",
+    "Decoding"
+  ],
+  [
+    "Ещё не выполнено. Выше показаны метаданные выбранного файла.",
+    "Not performed yet. The selected file metadata is shown above."
+  ],
+  [
+    "Планируемый выход",
+    "Planned output"
+  ],
+  [
+    "Декодированный сигнал",
+    "Decoded signal"
+  ],
+  [
+    "Сведение в стерео",
+    "Stereo downmix"
+  ],
+  [
+    "Многоканальный сигнал",
+    "Multichannel signal"
+  ],
+  [
+    "Контейнер обработки",
+    "Processing container"
+  ],
+  [
+    "Стерео",
+    "Stereo"
+  ],
+  [
+    "Уровень",
+    "Level"
+  ],
+  [
+    "Округление PCM",
+    "PCM rounding"
+  ],
+  [
+    "Переходы воспроизведения",
+    "Playback transitions"
+  ],
+  [
+    "Аудиовыход",
+    "Audio output"
+  ],
+  [
+    "Состояние ASIO",
+    "ASIO status"
+  ],
+  [
+    "Частота",
+    "Sample rate"
+  ],
+  [
+    "Windows и устройство",
+    "Windows and device"
+  ],
+  [
+    "Графический",
+    "Graphic"
+  ],
+  [
+    "Предпрослушивание EQ",
+    "EQ preview"
+  ],
+  [
+    "Исходное стерео",
+    "Original stereo"
+  ],
+  [
+    "Стерео после сведения",
+    "Downmixed stereo"
+  ],
+  [
+    "Многоканальный сигнал · расширение стерео не применяется",
+    "Multichannel signal · stereo widening is not applied"
+  ],
+  [
+    "Моно · расширение не применяется",
+    "Mono · stereo widening is not applied"
+  ],
+  [
+    "Исходная частота сохранена на входе аудиовыхода.",
+    "Original sample rate preserved at the audio output input."
+  ],
+  [
+    "Контроль активируется при запуске выхода.",
+    "Monitoring starts when the output starts."
+  ],
+  [
+    "Проверяются запросы драйвера на чтение звука, частота и запрос переинициализации.",
+    "Monitoring driver audio requests, sample rate and reset requests."
+  ],
+  [
+    "Устройство освобождено или ожидает запуска. Активного формата выхода нет.",
+    "Device released or waiting to start. There is no active output format."
+  ],
+  [
+    "Восстановить",
+    "Restore"
+  ],
+  [
+    "Для 5.1 нужны шесть каналов устройства и соответствующая акустика. В Авто двухканальный выход получает стерео со сведением центра, тылов и LFE. Для ASIO порядок выходов: L, R, C, LFE, тыл L, тыл R; каналы должны быть настроены в драйвере. Частота записи сохраняется.",
+    "5.1 requires six device channels and suitable speakers. In Auto, a two-channel output receives a stereo downmix of center, surrounds and LFE. ASIO order: L, R, C, LFE, surround L, surround R; configure channels in the driver. The original sample rate is preserved."
+  ],
+  [
+    "Теги имеют приоритет. Если тегов нет, можно использовать анализ из кэша. Целевой уровень анализа −18 LUFS; для тишины усиление не применяется. Альбомный анализ учитывает доступные треки альбома в текущем списке. Пик анализа учитывает пики между отсчётами (true peak). Защита применяется к уровню ReplayGain до EQ. Музыкальные файлы не меняются.",
+    "Tags take priority. If tags are missing, cached analysis can be used. The analysis target is −18 LUFS; silence is not amplified. Album analysis uses available album tracks in the current list. Analysis includes intersample peaks (true peak). Protection applies to the ReplayGain level before EQ. Music files are not changed."
+  ],
+  [
+    "Перед остановкой звук плавно затихает за 3 секунды. Плеер остаётся на паузе, обычная громкость сохраняется. Таймер действует только в этой сессии и запускается после «Применить».",
+    "Audio fades out over 3 seconds before stopping. The player remains paused and normal volume is preserved. The timer applies only to this session and starts after “Apply”."
+  ],
+  [
+    "Нет подходящих записей",
+    "No matching entries"
+  ],
+  [
+    "Попробуй другое название, исполнителя или альбом",
+    "Try a different title, artist or album"
+  ],
+  [
+    "Размер файла",
+    "File size"
+  ],
+  [
+    "Исходный файл",
+    "Source file"
+  ],
+  [
+    "Размер файла: …",
+    "File size: …"
+  ],
+  [
+    "пауза",
+    "paused"
+  ],
+  [
+    "пауза · устройство освобождено",
+    "paused · device released"
+  ],
+  [
+    "ожидает воспроизведения",
+    "waiting for playback"
+  ],
+  [
+    "Перейти",
+    "Go to"
+  ],
+  [
+    "Переименовать",
+    "Rename"
+  ],
+  [
+    "Поиск по тегам: MusicBrainz / Cover Art Archive.\nВ интернет отправляются только исполнитель и название из полей выше.",
+    "Search tags with MusicBrainz / Cover Art Archive.\nOnly the artist and title above are sent online."
+  ],
+  [
+    "Картинка сохраняется в тегах. Исходное изображение после записи можно переместить или удалить.",
+    "The image is saved in the tags. The original can be moved or deleted afterward."
+  ],
+  [
+    "Декодирую записи без DSP и сравниваю PCM. Первый проход может занять время; результаты кэшируются. Закрыть — отменить.",
+    "Decoding tracks without DSP and comparing PCM. The first pass may take time; results are cached. Close to cancel."
+  ],
+  [
+    "Сравнение не завершено: ",
+    "Comparison incomplete: "
+  ],
+  [
+    "Не удалось завершить проверку: ",
+    "Could not complete the check: "
+  ],
+  [
+    "20 Гц                                     1 кГц                                      20 кГц",
+    "20 Hz                                     1 kHz                                      20 kHz"
+  ],
+  [
+    "True peak: максимальный оценённый уровень после обработки плеера, до Windows и устройства. Сбрасывается при открытии EQ, изменении EQ и перемотке; измеряется только пока открыто это окно. Измеритель не ограничивает сигнал.",
+    "True peak: maximum estimated level after player processing, before Windows and the device. Reset on opening or changing EQ and seeking; measured only while this window is open. The meter does not limit the signal."
+  ],
+  [
+    "Однозначных совпадений не найдено. Проверь папку, теги и доступность диска.",
+    "No unambiguous matches found. Check the folder, tags and drive availability."
+  ],
+  [
+    "Проверь новые пути — D’AIR Pro",
+    "Review new paths — D’AIR Pro"
+  ],
+  [
+    "Совпали название, исполнитель, альбом, длительность и формат; размер файла проверен, если был сохранён. Это сопоставление по метаданным. Отметь только верные соответствия. Музыкальные файлы и исходные плейлисты не перезаписываются.",
+    "Title, artist, album, duration and format matched; file size was checked when available. This is a metadata match. Select only correct matches. Music files and original playlists are not overwritten."
+  ],
+  [
+    "Трека нет в текущей библиотеке или коллекции. Открой его папку и повтори попытку.",
+    "Track not found in the current library or collection. Open its folder and try again."
+  ],
+  [
+    "Коллекция, очередь, сохранённый индекс библиотеки и известные недоступные файлы. Поиск и вкладки не ограничивают проверку. Файлы не изменяются.",
+    "Checks the collection, queue, saved library index and known unavailable files. Search and tabs do not limit the check. Files are not changed."
+  ],
+  [
+    "Музыка из этих папок отображается вместе. Отключённые диски сохраняются в индексе с отметкой «Недоступно».",
+    "Music from these folders appears together. Disconnected drives remain in the index marked “Unavailable”."
+  ],
+  [
+    "Добавить закладку в ",
+    "Add bookmark at "
+  ],
+  [
+    "Закладка сохранена · ",
+    "Bookmark saved · "
+  ],
+  [
+    "Закладки · ",
+    "Bookmarks · "
+  ],
+  [
+    "Перетащи строку для изменения порядка. Alt+↑ / Alt+↓. Двойной щелчок — воспроизвести.",
+    "Drag a row to reorder. Alt+↑ / Alt+↓. Double-click to play."
+  ],
+  [
+    "Таймер завершён · воспроизведение на паузе",
+    "Timer finished · playback paused"
+  ],
+  [
+    "20–20 000 Гц · −20…+20 дБ · Q 0,1–10: больше Q — уже полоса.\nПрименяется выбранная вкладка EQ. Частоты выше диапазона записи пропускаются.",
+    "20–20,000 Hz · −20…+20 dB · Q 0.1–10: higher Q means a narrower band.\nThe selected EQ tab is applied. Frequencies above the recording range are skipped."
+  ],
+  [
+    "AutoEq ParametricEQ.txt, foobar2000 .feq или D’AIR Pro .json",
+    "AutoEq ParametricEQ.txt, foobar2000 .feq or D’AIR Pro .json"
+  ],
+  [
+    "Кривая EQ · 48 кГц · без предусиления и автозапаса",
+    "EQ curve · 48 kHz · no preamp or automatic headroom"
+  ],
+  [
+    "Нажми на пресет, чтобы сразу послушать. «Сохранить выбор» закрепляет настройки. Закрытие без сохранения возвращает прежний EQ.",
+    "Click a preset to preview it. “Save selection” keeps the settings. Closing without saving restores the previous EQ."
+  ],
+  [
+    "Перетащи треки, чтобы изменить порядок.\nВосстановление не запускает музыку автоматически.",
+    "Drag tracks to reorder.\nRestoring the queue does not start playback automatically."
+  ],
+  [
+    "Начало фрагмента здесь · ",
+    "Set segment start here · "
+  ],
+  [
+    "Конец фрагмента здесь · ",
+    "Set segment end here · "
+  ],
+  [
+    "Профили, эквалайзер, избранное, закладки и умные плейлисты. Музыка, обложки и кэш в копию не входят.",
+    "Includes profiles, equalizer, favorites, bookmarks and smart playlists. Music, artwork and cache are not included."
+  ],
+  [
+    "Восстановление остановит воспроизведение. Перед заменой будет автоматически сохранена копия текущих настроек. Текущий список треков останется на месте; музыку нужно хранить отдельно.",
+    "Restoring stops playback. A backup of current settings is saved automatically first. The current track list remains; music must be kept separately."
+  ],
+  [
+    "Сохраняются условия, а не копии треков. Состав обновляется при изменениях библиотеки. Для старого индекса дата добавления может быть неизвестна.",
+    "Search criteria are saved, not copies of tracks. Results update when the library changes. Date added may be unavailable for older indexes."
+  ],
+  [
+    "Отмеченные поля будут записаны во все выбранные файлы. Неотмеченные поля сохранятся. Пустое отмеченное поле очищает тег.",
+    "Selected fields are written to all selected files. Unselected fields are retained. An empty selected field clears the tag."
+  ],
+  [
+    "Записать поле «",
+    "Write field “"
+  ],
+  [
+    "Несколько исполнителей или жанров разделяй точкой с запятой (;). Для разных значений поле остаётся пустым, пока ты не задашь общее.",
+    "Separate multiple artists or genres with semicolons (;). A field with differing values remains empty until you enter a common value."
+  ],
+  [
+    "Звук не перекодируется. Обложки и остальные теги сохраняются. Запись выполняется отдельно для каждого файла; отмена останавливает оставшиеся файлы.",
+    "Audio is not re-encoded. Artwork and other tags are preserved. Files are written individually; canceling stops the remaining files."
+  ],
+  [
+    "Компьютер вышел из сна · нажми Play для продолжения",
+    "Computer woke from sleep · press Play to continue"
+  ],
+  [
+    "Команда воспроизведения: ",
+    "Playback command: "
+  ],
+  [
+    "Свои",
+    "My presets"
+  ],
+  [
+    "Встроенные D’AIR Pro",
+    "Built-in D’AIR Pro"
+  ],
+  [
+    "Импортированные",
+    "Imported"
+  ],
+  [
+    "Наушники",
+    "Headphones"
+  ],
+  [
+    "Характер звучания",
+    "Sound character"
+  ],
+  [
+    "Мягкий бас",
+    "Soft bass"
+  ],
+  [
+    "Мягкие высокие",
+    "Soft treble"
+  ],
+  [
+    "Вокал",
+    "Vocals"
+  ],
+  [
+    "Рок",
+    "Rock"
+  ],
+  [
+    "Джаз",
+    "Jazz"
+  ],
+  [
+    "Ночной",
+    "Night"
+  ],
+  [
+    "Pop · Q350 — драйв",
+    "Pop · Q350 — drive"
+  ],
+  [
+    "Pop · Q350 — удар",
+    "Pop · Q350 — punch"
+  ],
+  [
+    "Pop · Q350 — вокал",
+    "Pop · Q350 — vocals"
+  ],
+  [
+    "Pop · Q350 — воздух",
+    "Pop · Q350 — air"
+  ],
+  [
+    "Pop · Q350 — меньше гула",
+    "Pop · Q350 — less boom"
+  ],
+  [
+    "Pop · Q350 — foobar характер",
+    "Pop · Q350 — foobar character"
+  ],
+  [
+    "Объём · Q350 — драйв",
+    "Wide · Q350 — drive"
+  ],
+  [
+    "Объём · Q350 — удар",
+    "Wide · Q350 — punch"
+  ],
+  [
+    "Объём · Q350 — вокал",
+    "Wide · Q350 — vocals"
+  ],
+  [
+    "Объём · Q350 — воздух",
+    "Wide · Q350 — air"
+  ],
+  [
+    "Объём · Q350 — меньше гула",
+    "Wide · Q350 — less boom"
+  ],
+  [
+    "Объём · Q350 — foobar характер",
+    "Wide · Q350 — foobar character"
+  ],
+  [
+    "Объём · Q350 — сцена",
+    "Wide · Q350 — soundstage"
+  ],
+  [
+    "Каналы ASIO",
+    "ASIO channels"
+  ],
+  [
+    "Сохранить и выбрать",
+    "Save and select"
+  ],
+  [
+    "Из текущих настроек",
+    "From current settings"
+  ],
+  [
+    "Открыть",
+    "Open"
+  ]
+,
+  ["Авторские", "Author Presets"]
+]

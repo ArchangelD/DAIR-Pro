@@ -1,0 +1,93 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>DAIRPro</AssemblyName>
+    <RootNamespace>DAIRPro</RootNamespace>
+    <Version>1.0.0</Version>
+    <TargetLatestRuntimePatch>true</TargetLatestRuntimePatch>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <Product>D’AIR Pro</Product>
+    <AssemblyTitle>D’AIR Pro</AssemblyTitle>
+    <Description>D’AIR Pro — локальный аудиоплеер</Description>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\DAIRPro.ico</ApplicationIcon>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <DAIRProEdition Condition="'$(DAIRProEdition)' == ''">Public</DAIRProEdition>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(DAIRProUpdateDiagnostics)' == 'true'">
+    <DefineConstants>$(DefineConstants);DAIRPRO_UPDATE_DIAGNOSTICS</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(DAIRProEdition)' == 'Unofficial'">
+    <DefineConstants>$(DefineConstants);DAIRPRO_UNOFFICIAL</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(DAIRProEdition)' == 'Private'">
+    <DefineConstants>$(DefineConstants);DAIRPRO_PRIVATE;DAIRPRO_PERSONAL</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup><Compile Remove="**/*.local.cs" /></ItemGroup>
+  <ItemGroup Condition="'$(DAIRProEdition)' != 'Public'">
+    <Compile Remove="VibeWave.cs;VibeWaveValidation.cs" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DAIRProEdition)' != 'Unofficial'">
+    <Compile Remove="DiscogsWave.cs" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DAIRProEdition)' != 'Private'">
+    <Compile Remove="PersonalArtworkSource.cs;MeritWave.cs;MeritWaveTests.cs" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DAIRProEdition)' == 'Private' And '$(DAIRProPersonalArtworkAdapter)' != ''">
+    <Compile Include="$(DAIRProPersonalArtworkAdapter)" Link="PersonalArtworkAdapter.local.cs" />
+  </ItemGroup>
+  <PropertyGroup Condition="'$(DAIRProEdition)' == 'Private' And '$(DAIRProPersonalWaveAdapter)' != ''">
+    <DefineConstants>$(DefineConstants);DAIRPRO_CUSTOM_PERSONAL_WAVE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(DAIRProEdition)' == 'Private' And '$(DAIRProPersonalWaveAdapter)' != ''">
+    <Compile Include="$(DAIRProPersonalWaveAdapter)" Link="PersonalWaveAdapter.local.cs" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DAIRProEdition)' == 'Private'">
+    <Content Include="PrivateResources\**\*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Localization.en.json" WithCulture="false" />
+    <PackageReference Include="Microsoft.ML.OnnxRuntime" Version="1.25.1" GeneratePathProperty="true" />
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    <PackageReference Include="TagLibSharp" Version="2.3.0" />
+    <PackageReference Include="YamlDotNet" Version="18.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\DAIRPro.ico" />
+    <Resource Include="Assets\LivingPalette.ps" />
+    <Resource Include="Assets\AuroraField.ps" /><Resource Include="Assets\CinemaField.ps" /><Resource Include="Assets\CinemaMotionField.ps" />
+    <Resource Include="Assets\DAIRPro.png" /><Resource Include="Assets/DAIRProHeader-Ice.png" /><Resource Include="Assets/DAIRProHeader-Pearl.png" /><Resource Include="Assets\GlassWater.ps" /><Resource Include="Assets\AiryFlow.ps" /><Resource Include="Assets\AirVeilMask.png" />
+    <Resource Include="Assets\Lyrics\Roboto-Bold.ttf" />
+    <Content Include="Assets\Lyrics\Roboto-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="Native\**\*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="$(PkgMicrosoft_ML_OnnxRuntime)\LICENSE" Link="Licenses\ONNXRuntime-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Condition="Exists('$(PkgMicrosoft_ML_OnnxRuntime)\LICENSE')" />
+    <Content Include="$(PkgMicrosoft_ML_OnnxRuntime)\ThirdPartyNotices.txt" Link="Licenses\ONNXRuntime-ThirdPartyNotices.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Condition="Exists('$(PkgMicrosoft_ML_OnnxRuntime)\ThirdPartyNotices.txt')" />
+    <Content Include="SuperEQ.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="Presets\**\*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="Licenses\**\*;Sources\**\*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DAIRProEdition)' != 'Private'">
+    <Content Remove="Presets\foobar2000\**\*;Presets\originals\**\*;Presets\AutoEq\**\*;Presets\catalog.json;Presets\README.md;Native\fpcalc.exe;Native\Chromaprint-LICENSE.txt;Native\Chromaprint-NOTICE.txt" />
+  </ItemGroup>
+  <Target Name="ValidateEdition" BeforeTargets="PrepareForBuild">
+    <Error Condition="'$(DAIRProEdition)' != 'Public'" Text="Invalid DAIRProEdition." />
+    <Error Condition="'$(DAIRProEdition)' != 'Private' And ('$(DAIRProPersonalArtworkAdapter)' != '' Or '$(DAIRProPersonalWaveAdapter)' != '')" Text="Owner-private adapters are forbidden in Public and Unofficial editions." />
+    <Error Condition="'$(DAIRProDiscogsPersonal)' != ''" Text="Use DAIRProEdition=Unofficial instead of the former Personal flag." />
+  </Target>
+  <!-- Standalone transparent brand artwork for the owner and installer. -->
+  <Target Name="CopyStandaloneBrandArtwork" AfterTargets="Publish">
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\Assets\DAIRPro.png;$(MSBuildProjectDirectory)\Assets\DAIRPro-Full-Logo.png" DestinationFiles="$(PublishDir)DAIRPro.png;$(PublishDir)DAIRPro-Full-Logo.png" />
+  </Target>
+</Project>
+
+
+

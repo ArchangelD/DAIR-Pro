@@ -1,0 +1,18 @@
+Network features are optional and service terms are independent of software licenses.
+MusicBrainz API: non-commercial use is free; commercial users need their own service arrangement.
+https://musicbrainz.org/doc/MusicBrainz_API
+Cover Art Archive: images retain their owners' copyrights; user is responsible for use.
+https://beta.coverartarchive.org/
+Wikimedia Commons: candidates are filtered for PD/CC0 or credited CC BY/BY-SA;
+retain the attribution and comply with the applicable license if sharing the image.
+TheAudioDB: test keys are not for production; separately authorized key is required.
+Set DAIRPRO_AUDIODB_KEY in your own process environment; no key distributed.
+https://www.theaudiodb.com/docs_terms_of_use.php
+Cover search sends artist/album when requested; Deezer and Yandex actions open manual browser
+search links only. It never uploads music or entire library. Image save remains explicit.
+Automatic LRCLIB lookup is off on new Public/Unofficial profiles. When enabled explicitly, it
+sends the artist, title and available track metadata/duration, and stores the obtained
+lyrics locally according to user preferences. Lyrics remain subject to copyright.
+https://lrclib.net/docs
+GitHub update checks optional; LAN audio/playlist sharing starts only with user permission
+and trusted-device pairing. No analytics or telemetry affirmatively enabled by the app.
