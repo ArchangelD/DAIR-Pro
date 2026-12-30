@@ -1,9 +1,51 @@
-<p align="center"><img src="src/DAIRPro/Assets/DAIRPro-Full-Logo.png" alt="D’AIR Pro" width="460"></p>
+<p align="center"><img src="docs/preview/brochure-ru/01-Cover.png" alt="DAIR Pro glass cover" width="100%"></p>
 <h1 align="center">D’AIR Pro</h1>
 <p align="center">Your music. Your space. Your sound.</p>
 <p align="center"><strong>Windows x64</strong> · <strong>Local Hi-Fi playback</strong> · <a href="LICENSE">MIT License</a></p>
 
 A local desktop music player for Windows, built for personal music libraries and high-quality playback.
+
+## Presentation
+
+[Open the full gallery: 12 interface slides + 13 brochure pages](docs/preview/README.md)
+
+### Interface gallery (English)
+
+| | |
+|:---:|:---:|
+| [![Albums](docs/preview/interface/01-Albums.png)](docs/preview/interface/01-Albums.png) | [![Track list](docs/preview/interface/02-Track-list.png)](docs/preview/interface/02-Track-list.png) |
+
+<details><summary>View all 12 interface slides</summary>
+
+| | |
+|:---:|:---:|
+| [![Equalizer](docs/preview/interface/03-Equalizer.png)](docs/preview/interface/03-Equalizer.png) | [![Audio output](docs/preview/interface/04-Audio-output.png)](docs/preview/interface/04-Audio-output.png) |
+| [![ReplayGain](docs/preview/interface/05-ReplayGain.png)](docs/preview/interface/05-ReplayGain.png) | [![Transitions](docs/preview/interface/06-Transitions.png)](docs/preview/interface/06-Transitions.png) |
+| [![Lyrics](docs/preview/interface/07-Lyrics.png)](docs/preview/interface/07-Lyrics.png) | [![Sleep timer](docs/preview/interface/08-Sleep-timer.png)](docs/preview/interface/08-Sleep-timer.png) |
+| [![Appearance](docs/preview/interface/09-Appearance.png)](docs/preview/interface/09-Appearance.png) | [![Artwork](docs/preview/interface/10-Artwork.png)](docs/preview/interface/10-Artwork.png) |
+| [![Library layout](docs/preview/interface/11-Library-layout.png)](docs/preview/interface/11-Library-layout.png) | [![Animations](docs/preview/interface/12-Animations.png)](docs/preview/interface/12-Animations.png) |
+
+</details>
+
+### Product brochure (Russian)
+
+| | |
+|:---:|:---:|
+| [![HiFi Playback](docs/preview/brochure-ru/02-HiFi-Playback.png)](docs/preview/brochure-ru/02-HiFi-Playback.png) | [![Equalizer](docs/preview/brochure-ru/03-Equalizer.png)](docs/preview/brochure-ru/03-Equalizer.png) |
+
+<details><summary>View the remaining brochure pages</summary>
+
+| | |
+|:---:|:---:|
+| [![TinyASR Voice Control](docs/preview/brochure-ru/04-TinyASR-Voice-Control.png)](docs/preview/brochure-ru/04-TinyASR-Voice-Control.png) | [![Music Library](docs/preview/brochure-ru/05-Music-Library.png)](docs/preview/brochure-ru/05-Music-Library.png) |
+| [![Queue Playlists](docs/preview/brochure-ru/06-Queue-Playlists.png)](docs/preview/brochure-ru/06-Queue-Playlists.png) | [![Intelligent Discovery](docs/preview/brochure-ru/07-Intelligent-Discovery.png)](docs/preview/brochure-ru/07-Intelligent-Discovery.png) |
+| [![Artwork Metadata](docs/preview/brochure-ru/08-Artwork-Metadata.png)](docs/preview/brochure-ru/08-Artwork-Metadata.png) | [![Synchronized Lyrics](docs/preview/brochure-ru/09-Synchronized-Lyrics.png)](docs/preview/brochure-ru/09-Synchronized-Lyrics.png) |
+| [![Appearance Themes](docs/preview/brochure-ru/10-Appearance-Themes.png)](docs/preview/brochure-ru/10-Appearance-Themes.png) | [![Library Maintenance](docs/preview/brochure-ru/11-Library-Maintenance.png)](docs/preview/brochure-ru/11-Library-Maintenance.png) |
+| [![Windows Android Connectivity](docs/preview/brochure-ru/12-Windows-Android-Connectivity.png)](docs/preview/brochure-ru/12-Windows-Android-Connectivity.png) | [![System Integration](docs/preview/brochure-ru/13-System-Integration.png)](docs/preview/brochure-ru/13-System-Integration.png) |
+
+</details>
+
+> Private visual preview. Third-party media has not been cleared for public redistribution. Acoustic fingerprinting requires separately installed Chromaprint/fpcalc.
 
 ## Highlights
 - Local music collection: tracks, albums, Hi-Res, favorites, history, search and cover-art browsing.
