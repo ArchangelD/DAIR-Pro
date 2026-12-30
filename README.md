@@ -5,6 +5,12 @@
 
 A local desktop music player for Windows, built for personal music libraries and high-quality playback.
 
+## Trailer
+
+[![Watch the 60-second trailer](docs/preview/trailer-thumbnail.jpg)](docs/preview/DAIR-Pro-Trailer-4K120-Preview.mp4)
+
+[Watch / download the 4K 120 FPS trailer (silent preview)](docs/preview/DAIR-Pro-Trailer-4K120-Preview.mp4). Original soundtrack is pending permission.
+
 ## Presentation
 
 [Open the full gallery: 12 interface slides + 13 brochure pages](docs/preview/README.md)
