@@ -41,4 +41,6 @@
 
 Acoustic fingerprinting requires separately installed Chromaprint/fpcalc. Some screenshots were taken during pre-release development.
 
-Private visual review: third-party album artwork and media rights have not yet been cleared for public distribution.
+Album artwork and other third-party visual materials belong to their respective rights holders and are not covered by the MIT code license.
+
+Music: **Dominant** by **Punch Deck** ([original track](https://punchdeck.bandcamp.com/track/dominant), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Edited to a 60-second excerpt, with level adjustment and fades, synchronized to the trailer. No endorsement implied.

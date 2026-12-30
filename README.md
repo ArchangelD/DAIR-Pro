@@ -9,7 +9,9 @@ A local desktop music player for Windows, built for personal music libraries and
 
 [![Watch the 60-second trailer](docs/preview/trailer-thumbnail.jpg)](docs/preview/DAIR-Pro-Trailer-4K120-Preview.mp4)
 
-[Watch / download the 4K 120 FPS trailer (silent preview)](docs/preview/DAIR-Pro-Trailer-4K120-Preview.mp4). Original soundtrack is pending permission.
+[Watch / download the 4K 120 FPS trailer](docs/preview/DAIR-Pro-Trailer-4K120-Preview.mp4).
+
+Music: **Dominant** by **Punch Deck** ([original track](https://punchdeck.bandcamp.com/track/dominant), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Edited to a 60-second excerpt, with level adjustment and fades, synchronized to the trailer. No endorsement implied.
 
 ## Presentation
 
@@ -40,7 +42,7 @@ A local desktop music player for Windows, built for personal music libraries and
 
 [Russian edition (13 pages)](docs/preview/README.md#product-brochure-russian)
 
-> Private visual preview. Third-party media has not been cleared for public redistribution. Acoustic fingerprinting requires separately installed Chromaprint/fpcalc.
+> Album artwork and other third-party visual materials shown in screenshots belong to their respective rights holders and are not covered by the MIT code license. Acoustic fingerprinting requires separately installed Chromaprint/fpcalc.
 
 ## Highlights
 - Local music collection: tracks, albums, Hi-Res, favorites, history, search and cover-art browsing.
