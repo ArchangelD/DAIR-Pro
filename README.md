@@ -7,9 +7,9 @@ A local desktop music player for Windows, built for personal music libraries and
 
 ## Trailer
 
-[![Watch the 60-second trailer](docs/preview/trailer-thumbnail.jpg)](docs/preview/DAIR-Pro-Trailer-4K120-Preview.mp4)
+https://github.com/user-attachments/assets/de9e14b0-921c-4dc1-bd72-fdee9d3b70d0
 
-[Watch / download the 4K 120 FPS trailer](docs/preview/DAIR-Pro-Trailer-4K120-Preview.mp4).
+[Download the full 4K / 120 FPS trailer](https://github.com/ArchangelD/DAIR-Pro/raw/refs/heads/main/docs/preview/DAIR-Pro-Trailer-4K120-Preview.mp4).
 
 Music: **Dominant** by **Punch Deck** ([original track](https://punchdeck.bandcamp.com/track/dominant), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Edited to a 60-second excerpt, with level adjustment and fades, synchronized to the trailer. No endorsement implied.
 
